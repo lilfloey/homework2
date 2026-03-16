@@ -74,7 +74,7 @@ class Program
             tasks[i] = Task.Run(() =>
             {
                 long insideCount = 0;
-                // новий Random для кожного потоку для уникнення блокувань та коректностіі
+                // новий Random для кожного потоку для уникнення блокувань та коректностііі
                 Random rand = new Random(Guid.NewGuid().GetHashCode());
 
                 for (long j = 0; j < batchSize; j++)
